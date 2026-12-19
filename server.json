@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.iride360/booking",
+  "title": "iRide360 Chauffeur Booking",
+  "description": "Book LA & LAX luxury chauffeur rides: live quotes, reservations, and booking changes.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.iride360.com",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.iride360.com/api/public/mcp"
+    }
+  ]
+}
